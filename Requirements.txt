@@ -1,0 +1,36 @@
+# ===== Web App / UI =====
+streamlit>=1.32.0
+
+# ===== Audio Ingestion =====
+yt-dlp>=2024.3.10          # download audio from YouTube URLs
+pydub>=0.25.1               # audio format handling/conversion
+ffmpeg-python>=0.2.0        # ffmpeg bindings (requires ffmpeg installed on system)
+
+# ===== Local Transcription (Whisper) =====
+openai-whisper>=20231117
+torch>=2.2.0                # required by whisper (use CUDA build if GPU available)
+
+# ===== Translation (Hindi -> English) =====
+deep-translator>=1.11.4
+
+# ===== LangChain / LCEL + Mistral =====
+langchain>=0.1.16
+langchain-core>=0.1.45
+langchain-community>=0.0.34
+langchain-mistralai>=0.1.6
+mistralai>=0.1.8            # Mistral free-tier API client
+
+# ===== RAG: Vector Store + Embeddings =====
+chromadb>=0.4.24
+sentence-transformers>=2.6.1
+langchain-huggingface>=0.0.1
+huggingface-hub>=0.22.2
+
+# ===== Export (PDF / Text) =====
+fpdf2>=2.7.9
+reportlab>=4.1.0
+
+# ===== Utilities =====
+python-dotenv>=1.0.1
+numpy>=1.26.4
+tqdm>=4.66.2
